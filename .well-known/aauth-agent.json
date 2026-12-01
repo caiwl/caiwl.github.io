@@ -1,0 +1,6 @@
+{
+  "issuer": "https://caiwl.github.io",
+  "jwks_uri": "https://caiwl.github.io/.well-known/jwks.json",
+  "client_name": "William Cai",
+  "logo_uri": "https://avatars.githubusercontent.com/u/5763175?v=4"
+}

@@ -1,0 +1,16 @@
+{
+  "keys": [
+    {
+      "crv": "Ed25519",
+      "x": "uagvfcsz9h1X1SWad3IupRwtduhkmqaPa91zzLe8Ey4",
+      "kty": "OKP",
+      "alg": "Ed25519",
+      "kid": "2026-12-01_947",
+      "use": "sig",
+      "aauth": {
+        "device": "cursor",
+        "created": "2026-12-01"
+      }
+    }
+  ]
+}
