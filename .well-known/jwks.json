@@ -2,10 +2,10 @@
   "keys": [
     {
       "crv": "Ed25519",
-      "x": "uagvfcsz9h1X1SWad3IupRwtduhkmqaPa91zzLe8Ey4",
+      "x": "g5aYMZk3Jp4EVC7M-NSVI1caNQ1cz8Wyyp2ckB-E7Pc",
       "kty": "OKP",
       "alg": "Ed25519",
-      "kid": "2026-12-01_947",
+      "kid": "2026-12-01_3c9",
       "use": "sig",
       "aauth": {
         "device": "cursor",
